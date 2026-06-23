@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Return Book - Library Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <h1>Library Management</h1>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="dashboard">Dashboard</a></li>
+      <li><a href="books.html" data-page="books">Books</a></li>
+      <li><a href="issue.html" data-page="issue">Issue Book</a></li>
+      <li><a href="return.html" data-page="return">Return Book</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div id="storageWarning" class="alert"></div>
+    <h2 class="page-title">Return Book</h2>
+
+    <!-- Return Book Form -->
+    <div class="form-section">
+      <h2>Return an Issued Book</h2>
+      <div id="returnAlert" class="alert"></div>
+      <form id="returnForm">
+        <div class="form-group">
+          <label for="returnBookId">Book ID</label>
+          <input type="text" id="returnBookId" placeholder="Enter Book ID to return (e.g. B001)" required>
+        </div>
+        <button type="submit" class="btn btn-success">Return Book</button>
+      </form>
+    </div>
+
+    <!-- Issued Books Available for Return -->
+    <div class="table-section">
+      <h2>Issued Books (Ready to Return)</h2>
+      <p id="returnEmptyMessage" class="empty-message" style="display: none;">No issued books to return.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Book ID</th>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Student Name</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="returnTableBody">
+          <!-- Returnable books are added here by JavaScript -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Library Management System &copy; 2026</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/return.js"></script>
+</body>
+</html>

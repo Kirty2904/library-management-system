@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books - Library Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <h1>Library Management</h1>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="dashboard">Dashboard</a></li>
+      <li><a href="books.html" data-page="books">Books</a></li>
+      <li><a href="issue.html" data-page="issue">Issue Book</a></li>
+      <li><a href="return.html" data-page="return">Return Book</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div id="storageWarning" class="alert"></div>
+    <h2 class="page-title">Manage Books</h2>
+
+    <!-- Add Book Form -->
+    <div class="form-section">
+      <h2>Add New Book</h2>
+      <div id="addAlert" class="alert"></div>
+      <form id="addBookForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookId">Book ID</label>
+            <input type="text" id="bookId" placeholder="e.g. B001" required>
+          </div>
+          <div class="form-group">
+            <label for="bookName">Book Name</label>
+            <input type="text" id="bookName" placeholder="e.g. To Kill a Mockingbird" required>
+          </div>
+          <div class="form-group">
+            <label for="authorName">Author Name</label>
+            <input type="text" id="authorName" placeholder="e.g. Harper Lee" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Add Book</button>
+      </form>
+    </div>
+
+    <!-- Search Books -->
+    <div class="form-section">
+      <h2>Search Books</h2>
+      <div class="search-bar">
+        <select id="searchType">
+          <option value="bookId">Search by Book ID</option>
+          <option value="bookName">Search by Book Name</option>
+        </select>
+        <input type="text" id="searchInput" placeholder="Enter search term...">
+        <button type="button" id="searchBtn" class="btn btn-primary">Search</button>
+        <button type="button" id="clearSearchBtn" class="btn btn-secondary">Clear</button>
+      </div>
+    </div>
+
+    <!-- View All Books Table -->
+    <div class="table-section">
+      <h2>All Books</h2>
+      <p id="emptyMessage" class="empty-message" style="display: none;">No books found. Add your first book above!</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Book ID</th>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="booksTableBody">
+          <!-- Books are added here by JavaScript -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Library Management System &copy; 2026</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/books.js"></script>
+</body>
+</html>

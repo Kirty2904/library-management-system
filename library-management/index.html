@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Library Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <h1>Library Management</h1>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="dashboard">Dashboard</a></li>
+      <li><a href="books.html" data-page="books">Books</a></li>
+      <li><a href="issue.html" data-page="issue">Issue Book</a></li>
+      <li><a href="return.html" data-page="return">Return Book</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+    <div id="storageWarning" class="alert"></div>
+    <h2 class="page-title">Dashboard</h2>
+
+    <!-- Dashboard Statistics Cards -->
+    <div class="dashboard-cards">
+      <div class="card total">
+        <h3>Total Books</h3>
+        <p class="number" id="totalBooks">0</p>
+      </div>
+      <div class="card issued">
+        <h3>Issued Books</h3>
+        <p class="number" id="issuedBooks">0</p>
+      </div>
+      <div class="card available">
+        <h3>Available Books</h3>
+        <p class="number" id="availableBooks">0</p>
+      </div>
+    </div>
+
+    <p>Welcome to the Library Management System. Sample books (B001–B005) are pre-loaded. Use the navigation menu to add books, issue books to students, or return books.</p>
+  </div>
+
+  <footer class="footer">
+  <p>Library Management System &copy; 2026</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
